@@ -2,7 +2,6 @@
 
 ### Environnement de développement
 
-- [Pré-requis](https://github.com/parlemonde/1villageV2/wiki/Pr%C3%A9-requis)
 - [Convention de nommage](https://github.com/parlemonde/1villageV2/wiki/conventionnommage)
 - [Github](https://github.com/parlemonde/1villageV2/wiki/Git)
 - [VSCode](https://github.com/parlemonde/1villageV2/wiki/VSCode)
