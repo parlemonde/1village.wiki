@@ -20,7 +20,13 @@
 - [Environnement de production](https://github.com/parlemonde/1villageV2/wiki/Deployer-sur-Prod)
 
 ### Organisation du workflow des Issues et Pull Request
+
 - [Issues et Pull Request](https://github.com/parlemonde/1villageV2/wiki/Organisation-du-workflow-des-Issues-et-Pull-Request)
+
+### BDD
+- [Base de données à télécharger pour débuter](https://drive.google.com/file/d/1YsUsYIuCgurzJLUhBC5_mzf4COaKyRwE/view)
+- [Connexion DB](https://github.com/parlemonde/1villageV2/wiki/Connexion-DB)
+- [Setup Base de données en Local](https://github.com/parlemonde/1villageV2/wiki/Database-Setup-and-Local-Data-Import-Guide)
 
 ### Contribuer & montée en compétence
 
