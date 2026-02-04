@@ -1,0 +1,39 @@
+- [Premiers pas? Démarrez ici!](https://github.com/parlemonde/1villageV2/wiki/Premiers-pas)
+
+### Environnement de développement
+
+- [Pré-requis](https://github.com/parlemonde/1villageV2/wiki/Pr%C3%A9-requis)
+- [Convention de nommage](https://github.com/parlemonde/1villageV2/wiki/conventionnommage)
+- [Github](https://github.com/parlemonde/1villageV2/wiki/Git)
+- [VSCode](https://github.com/parlemonde/1villageV2/wiki/VSCode)
+- [NodeJS](https://github.com/parlemonde/1villageV2/wiki/NodeJS)
+- [Docker](https://github.com/parlemonde/1villageV2/wiki/Docker)
+- [PNPM](https://github.com/parlemonde/1villageV2/wiki/PNPM)
+
+### Démarrer 1village localement
+
+- [Lancer 1villageV2 avec PNPM](https://github.com/parlemonde/1village/wiki/Lancer-1villageV2-Avec-PNPM)
+
+### Déploiement
+
+- [Github workflow](https://github.com/parlemonde/1villageV2/wiki/Github-workflow)
+- [Environnement de staging](https://github.com/parlemonde/1villageV2/wiki/Deployer-sur-Staging)
+- [Environnement de production](https://github.com/parlemonde/1villageV2/wiki/Deployer-sur-Prod)
+
+### Organisation du workflow des Issues et Pull Request
+- [Issues et Pull Request](https://github.com/parlemonde/1villageV2/wiki/Organisation-du-workflow-des-Issues-et-Pull-Request)
+
+### Contribuer & montée en compétence
+
+- [Structure du projet](https://github.com/parlemonde/1villageV2/wiki/Structure-du-projet)
+- [Frontend: ReactJS + NextJS + Typescript](https://github.com/parlemonde/1villageV2/wiki/Frontend)
+- [Backend: NodeJS + Typescript](https://github.com/parlemonde/1villageV2/wiki/Backend)
+
+### Devops
+- [Infrastructure sur AWS](https://github.com/parlemonde/1villageV2/wiki/Infrastructure-sur-AWS)
+- [Déployer 1villageV2sur un serveur AWS](https://github.com/parlemonde/1villageV2/wiki/Déploiement-de-1VillageV2-sur-un-serveur-AWS)
+
+### FAQ
+
+- [Foire aux questions](https://github.com/parlemonde/1villageV2/wiki/Foire-aux-questions)
+- [Tuto pour enregistrer des fichiers en local](https://github.com/parlemonde/1villageV2/wiki/%C3%89viter-les-bugs-d'enregistrement-de-fichier-en-local)
