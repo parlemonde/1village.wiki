@@ -1,36 +1,46 @@
-Bienvenue dans les prémices du wiki d'1villageV2 !
+## 👋 Bienvenue sur la documentation de 1VillageV2 !
 
+- [Premiers pas? Démarrez ici!](https://github.com/parlemonde/1villageV2/wiki/Premiers-pas)
 
-1. pnpm install (a faire 1 fois, et après pull des branches)
-2. pnpm dev pour lancer le projet.
-3. dans un autre terminal: pnpm db:migrate pour créer les tables et les données par défaut.
-4. Aller à http://localhost:3000/ et utiliser: admin@example.org/Admin1234 pour se connecter.
-5. dans un autre terminal: pnpm db:studio pour lancer [drizzle studio](https://orm.drizzle.team/drizzle-studio/overview).
-6. Aller à https://local.drizzle.studio/ pour accéder à une console qui gère la BDD.
+### Environnement de développement
+- [Convention de nommage](https://github.com/parlemonde/1villageV2/wiki/conventionnommage)
+- [Github](https://github.com/parlemonde/1villageV2/wiki/Git)
+- [VSCode](https://github.com/parlemonde/1villageV2/wiki/VSCode)
+- [NodeJS](https://github.com/parlemonde/1villageV2/wiki/NodeJS)
+- [Docker](https://github.com/parlemonde/1villageV2/wiki/Docker)
+- [PNPM](https://github.com/parlemonde/1villageV2/wiki/PNPM)
 
+### Démarrer 1villageV2 localement (prioriser Docker)
 
-Le .env
-APP_SECRET=123
-STOCKAGE_PROVIDER_NAME=local
-S3_BUCKET_NAME=1village
-S3_ACCESS_KEY=minio
-S3_SECRET_KEY=minio123
-S3_USE_SSL=true
-USE_MINIO=true
-MINIO_HOST=http://localhost:9000/
-NEXT_PUBLIC_HOST_URL=http://localhost:5000/
-HOST_URL=http://localhost:5000/
-NEXT_PUBLIC_BASE_APP=/api
-DB_TYPE=mysql
-DB_HOST=mysql
-DB_PORT=3306
-DB_PASS=my-secret-pw
-DB_USER=root
-ADMIN_PSEUDO=PLMO1_admin
-ADMIN_PASSWORD=Admin1234
+- [Lancer 1VillageV2 avec PNPM](https://github.com/parlemonde/1village/wiki/Lancer-1villageV2-Avec-PNPM)
 
+### Déploiement
 
-Identifiants : 
-id : Admin
-mdp : Admin1234
+- [Github workflow](https://github.com/parlemonde/1villageV2/wiki/Github-workflow)
+- [Environnement de staging](https://github.com/parlemonde/1villageV2/wiki/Deployer-sur-Staging)
+- [Environnement de production](https://github.com/parlemonde/1villageV2/wiki/Deployer-sur-Prod)
+
+### Organisation du workflow des issues et Pull Request
+- [Issues et Pull Request](https://github.com/parlemonde/1villageV2/wiki/Organisation-du-workflow-des-Issues-et-Pull-Request)
+
+### BDD
+
+- [Base de données à télécharger pour débuter](https://drive.google.com/file/d/1YsUsYIuCgurzJLUhBC5_mzf4COaKyRwE/view)
+- [Connexion DB](https://github.com/parlemonde/1villageV2/wiki/Connexion-DB)
+- [Setup Base de données en Local](https://github.com/parlemonde/1villageV2/wiki/Database-Setup-and-Local-Data-Import-Guide)
+
+### Contribuer & montée en compétence
+
+- [Structure du projet](https://github.com/parlemonde/1villageV2/wiki/Structure-du-projet)
+- [Frontend: ReactJS + NextJS + Typescript](https://github.com/parlemonde/1villageV2/wiki/Frontend)
+- [Backend: NodeJS + Typescript](https://github.com/parlemonde/1villageV2/wiki/Backend)
+
+### Devops
+- [Infrastructure sur AWS](https://github.com/parlemonde/1villageV2/wiki/Infrastructure-sur-AWS)
+- [Déployer 1villageV2 sur un serveur AWS](https://github.com/parlemonde/1villageV2/wiki/Déploiement-de-1Village-sur-un-serveur-AWS)
+
+### FAQ
+
+- [Foire aux questions](https://github.com/parlemonde/1villageV2/wiki/Foire-aux-questions)
+- [Tuto pour enregistrer des fichiers en local](https://github.com/parlemonde/1villageV2/wiki/%C3%89viter-les-bugs-d'enregistrement-de-fichier-en-local)
 
