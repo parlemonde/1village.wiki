@@ -1,4 +1,4 @@
-# Installation et utilisation de Git et GitHub
+# Installation et utilisation de Git via GitHub
 
 Nous utilisons Git pour versionner le projet.
 
