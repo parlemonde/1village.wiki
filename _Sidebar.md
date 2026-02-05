@@ -3,7 +3,7 @@
 ### Environnement de développement
 
 - [Convention de nommage](https://github.com/parlemonde/1villageV2/wiki/conventionnommage)
-- [Github](https://github.com/parlemonde/1villageV2/wiki/Git)
+- [Github](https://github.com/parlemonde/1villageV2/wiki/GitHub)
 - [VSCode](https://github.com/parlemonde/1villageV2/wiki/VSCode)
 - [NodeJS](https://github.com/parlemonde/1villageV2/wiki/NodeJS)
 - [Docker](https://github.com/parlemonde/1villageV2/wiki/Docker)
