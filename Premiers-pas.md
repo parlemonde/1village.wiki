@@ -11,4 +11,4 @@ J'ai écrit ce guide en trois grandes parties à suivre étape par étape :
 
 Commençons maintenant avec la première partie:
 
-[<= Précédent: Accueil](https://github.com/parlemonde/1villageV2/wiki) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Suivant: Installer Git =>](https://github.com/parlemonde/1villageV2/wiki/Git)
+[<= Précédent: Accueil](https://github.com/parlemonde/1villageV2/wiki) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Suivant: Installer Git =>](https://github.com/parlemonde/1villageV2/wiki/GitHub)
