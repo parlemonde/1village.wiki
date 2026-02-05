@@ -36,7 +36,7 @@
 
 ### Devops
 - [Infrastructure sur AWS](https://github.com/parlemonde/1villageV2/wiki/Infrastructure-sur-AWS)
-- [Déployer 1villageV2sur un serveur AWS](https://github.com/parlemonde/1villageV2/wiki/Déploiement-de-1VillageV2-sur-un-serveur-AWS)
+- [Déployer 1villageV2 sur un serveur AWS](https://github.com/parlemonde/1villageV2/wiki/Déploiement-de-1VillageV2-sur-un-serveur-AWS)
 
 ### FAQ
 
