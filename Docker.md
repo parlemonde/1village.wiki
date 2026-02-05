@@ -16,8 +16,4 @@ docker run hello-world
 
 <br/>
 
-Passée cette étape, vous êtes maintenant prêt à lancer localement le projet!
-
-<br/>
-
 [<= Précédent: NodeJS](https://github.com/parlemonde/1villageV2/wiki/NodeJS) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Suivant: Installer PNPM =>](https://github.com/parlemonde/1villageV2/wiki/PNPM)
