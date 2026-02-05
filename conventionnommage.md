@@ -35,4 +35,4 @@ Catégorie de type de développement :
 - Hot fix
 - Feature
 
-_Ex : Feature-Filtre-rôle-VIL132
+_Ex : Feature-Filtre-rôle-VIL132_
