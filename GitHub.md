@@ -6,22 +6,22 @@ Le lien du projet est: https://github.com/parlemonde/1villageV2
 
 Étapes à suivre décrites plus bas dans cette page :
 
-- [Créez votre compte Github](https://github.com/parlemonde/1villageV2/wiki/GitHub#si-aucun-compte-github-cr%C3%A9ez-votre-compte-github)
-- [Group Git Asso-ParLeMonde](https://github.com/parlemonde/1villageV2/wiki/GitHub#assurez-vous-que-vous-soyez-bien-membre-du-groupe-git-asso-parlemonde)
+- [Créer votre compte Github](https://github.com/parlemonde/1villageV2/wiki/GitHub#si-aucun-compte-github-cr%C3%A9er-votre-compte-github)
+- [Indiquer son compte GitHub](https://github.com/parlemonde/1villageV2/wiki/GitHub#Indiquer-son-compte-GitHub-%C3%A0-un-membre-long-terme-de-1villagev2)
 - [Ajouter une clé SSH sur Github](https://github.com/parlemonde/1villageV2/wiki/GitHub#ajouter-une-cl%C3%A9-ssh-sur-github-mac-et-linux-seulement)
 - [Installer Github Desktop](https://github.com/parlemonde/1villageV2/wiki/GitHub#installer-github-desktop)
 - [Cloner le projet](https://github.com/parlemonde/1villageV2/wiki/GitHub#cloner-le-projet)
 
 <br />
 
-## Si aucun compte GitHub, créez votre compte Github
+## Si aucun compte GitHub, créer votre compte Github
 
-==> https://github.com/join
+Il vous faut créer un compte GitHub en suivant le lien suivant : https://github.com/join
 
-## Assurez-vous que vous soyez bien membre du groupe Git Asso-ParLeMonde
+## Indiquer son compte GitHub à un membre long terme de 1villageV2
 
-Allez sur la page: https://github.com/orgs/parlemonde/people
-Et vérifiez votre présence. Si vous n'êtes pas encore membre, demandez une invitation à **Élise Kenmegne** où **David Robert-Ansart** sur le Slack (https://join.slack.com/share/zt-kjee5hu8-y_ESxGcR2HTLdf4AXrIvgg).
+Vérifiez si vous avez accès à ce lien : https://github.com/parlemonde/1villageV2
+Si ce n'est pas le cas, demandez une invitation à **Élise Kenmegne** où **David Robert-Ansart** sur le Slack ou par mail (https://join.slack.com/share/zt-kjee5hu8-y_ESxGcR2HTLdf4AXrIvgg).
 
 ## Ajouter une clé SSH sur Github (Mac et Linux seulement)
 
