@@ -11,7 +11,7 @@
 
 ### Démarrer 1village localement
 
-- [Lancer 1villageV2 avec PNPM](https://github.com/parlemonde/1village/wiki/Lancer-1villageV2-Avec-PNPM)
+- [Lancer 1villageV2 avec PNPM](https://github.com/parlemonde/1villageV2/wiki/Lancer-1villageV2-Avec-PNPM)
 
 ### Déploiement
 
