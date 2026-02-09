@@ -12,7 +12,7 @@
 
 ### Démarrer 1villageV2 localement (prioriser Docker)
 
-- [Lancer 1VillageV2 avec PNPM](https://github.com/parlemonde/1village/wiki/Lancer-1villageV2-Avec-PNPM)
+- [Lancer 1VillageV2 avec PNPM](https://github.com/parlemonde/1villageV2/wiki/Lancer-1villageV2-Avec-PNPM)
 
 ### Déploiement
 
